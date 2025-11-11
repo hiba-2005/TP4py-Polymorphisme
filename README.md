@@ -78,6 +78,7 @@ TP4/
 ├── Exercice3/
 │   ├── paiements.py
 │   └── test_paiements.py
-│
+├──image
 └── README.md
+
 ````
